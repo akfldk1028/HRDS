@@ -22,6 +22,7 @@ urlpatterns = [
     
     # API v1 endpoints
     path('api/v1/aria-sessions/', include('aria_sessions.urls')),  # 통합 스트리밍 메인
+    path('api/v1/mps/', include('mps.urls')),  # MPS (Machine Perception Services)
     
     # Universal XR Devices - 다중 기기 지원 시스템 🚀
     path('api/xr-devices/', include('xr_devices.urls')),  # 통합 XR 기기 관리 (devices, aria_kafka 대체)

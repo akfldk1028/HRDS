@@ -569,9 +569,9 @@ class ConcurrentSensorPageView(View):
         body {
             margin: 0;
             padding: 20px;
-            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            background: #ffffff;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            color: white;
+            color: #333;
         }
         
         .container {
@@ -581,45 +581,60 @@ class ConcurrentSensorPageView(View):
         
         .header {
             text-align: center;
-            margin-bottom: 30px;
+            margin-bottom: 24px;
+            padding: 20px;
         }
         
         .title {
-            font-size: 2.5rem;
-            margin: 0;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-size: 1.8rem;
+            margin: 0 0 8px 0;
+            color: #343a40;
+            font-weight: 500;
         }
         
         .sensors-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
             margin-bottom: 30px;
         }
         
         .sensor-box {
-            background: rgba(255,255,255,0.1);
-            border-radius: 15px;
-            padding: 20px;
-            backdrop-filter: blur(10px);
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 16px;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: box-shadow 0.2s ease;
+        }
+        
+        .sensor-box:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
         
         .new-sensor {
-            background: linear-gradient(135deg, rgba(255,107,107,0.2), rgba(116,185,255,0.2));
-            border: 1px solid rgba(255,107,107,0.3);
+            border-left: 3px solid #007bff;
         }
         
         .sensor-title {
-            text-align: center;
-            font-size: 1.2rem;
-            margin-bottom: 15px;
-            color: #e74c3c;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            color: #6c757d;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
         }
         
         .sensor-data {
-            font-family: monospace;
-            font-size: 0.9rem;
-            line-height: 1.6;
+            font-family: 'SF Mono', 'Monaco', monospace;
+            font-size: 0.8rem;
+            line-height: 1.4;
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 6px;
+            border: none;
+            min-height: 120px;
+            color: #6c757d;
         }
         
         .controls {
@@ -630,13 +645,13 @@ class ConcurrentSensorPageView(View):
         .btn {
             padding: 12px 24px;
             border: none;
-            border-radius: 25px;
+            border-radius: 8px;
             font-size: 1rem;
-            font-weight: bold;
+            font-weight: 500;
             cursor: pointer;
             transition: all 0.3s ease;
             margin: 0 10px;
-            background: linear-gradient(45deg, #27ae60, #2ecc71);
+            background: #007bff;
             color: white;
         }
         
@@ -646,16 +661,17 @@ class ConcurrentSensorPageView(View):
         }
         
         .stop-btn {
-            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            background: #dc3545;
         }
         
         .status {
             text-align: center;
-            font-size: 1.1rem;
-            margin: 15px 0;
-            padding: 10px;
-            background: rgba(0,0,0,0.3);
-            border-radius: 10px;
+            font-size: 0.9rem;
+            margin: 16px 0;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            color: #6c757d;
         }
         
         .stats {
@@ -666,16 +682,19 @@ class ConcurrentSensorPageView(View):
         }
         
         .stat-box {
-            background: rgba(0,0,0,0.3);
-            padding: 15px;
-            border-radius: 10px;
+            background: #ffffff;
+            padding: 16px;
+            border-radius: 6px;
             text-align: center;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.04);
         }
         
         .stat-value {
             font-size: 1.5rem;
-            font-weight: bold;
-            color: #e74c3c;
+            font-weight: 500;
+            color: #495057;
+            margin-bottom: 4px;
         }
     </style>
 </head>

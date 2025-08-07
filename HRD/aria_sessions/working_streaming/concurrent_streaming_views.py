@@ -397,9 +397,9 @@ class ConcurrentStreamingPageView(View):
         body {
             margin: 0;
             padding: 20px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #0f0f0f;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            color: white;
+            color: #ffffff;
         }
         
         .container {
@@ -410,12 +410,20 @@ class ConcurrentStreamingPageView(View):
         .header {
             text-align: center;
             margin-bottom: 30px;
+            padding: 30px;
+            background: #1a1a1a;
+            border-radius: 20px;
+            border: 1px solid #333;
         }
         
         .title {
-            font-size: 2.5rem;
+            font-size: 3rem;
             margin: 0;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 900;
         }
         
         .cameras-grid {
@@ -426,29 +434,40 @@ class ConcurrentStreamingPageView(View):
         }
         
         .camera-box {
-            background: rgba(255,255,255,0.1);
-            border-radius: 15px;
-            padding: 20px;
-            backdrop-filter: blur(10px);
+            background: #1a1a1a;
+            border-radius: 20px;
+            padding: 25px;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+        
+        .camera-box:hover {
+            border-color: #ff6b6b;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.2);
         }
         
         .camera-title {
             text-align: center;
-            font-size: 1.2rem;
+            font-size: 1.4rem;
             margin-bottom: 15px;
-            color: #ff6b6b;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
         }
         
         .image-container {
             width: 100%;
-            height: 300px;
+            height: 400px;
             background: #000;
-            border-radius: 10px;
+            border-radius: 15px;
             display: flex;
             align-items: center;
             justify-content: center;
             position: relative;
             overflow: hidden;
+            border: 2px solid #333;
         }
         
         .camera-image {
@@ -468,16 +487,18 @@ class ConcurrentStreamingPageView(View):
         }
         
         .btn {
-            padding: 12px 24px;
+            padding: 15px 30px;
             border: none;
-            border-radius: 25px;
-            font-size: 1rem;
-            font-weight: bold;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 700;
             cursor: pointer;
             transition: all 0.3s ease;
-            margin: 0 10px;
-            background: linear-gradient(45deg, #4CAF50, #45a049);
+            margin: 0 15px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
             color: white;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
         
         .btn:hover {
@@ -486,16 +507,18 @@ class ConcurrentStreamingPageView(View):
         }
         
         .stop-btn {
-            background: linear-gradient(45deg, #f44336, #d32f2f);
+            background: linear-gradient(45deg, #ff4757, #ff3742);
         }
         
         .status {
             text-align: center;
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             margin: 15px 0;
-            padding: 10px;
-            background: rgba(0,0,0,0.3);
-            border-radius: 10px;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 15px;
+            border: 1px solid #333;
+            font-weight: 600;
         }
         
         .stats {
@@ -506,16 +529,26 @@ class ConcurrentStreamingPageView(View):
         }
         
         .stat-box {
-            background: rgba(0,0,0,0.3);
-            padding: 15px;
-            border-radius: 10px;
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 15px;
             text-align: center;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+        
+        .stat-box:hover {
+            border-color: #4ecdc4;
+            box-shadow: 0 5px 20px rgba(78, 205, 196, 0.2);
         }
         
         .stat-value {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #ff6b6b;
+            font-size: 2rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
         }
     </style>
 </head>
